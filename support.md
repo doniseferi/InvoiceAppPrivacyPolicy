@@ -1,19 +1,19 @@
 # How We Can Help: Your Guide to Invoice Application
 
-Welcome aboard! We built Invoice Application because we know UK tradespeople have better things to do than spend their evenings buried in paperwork. This is your complete, offline-first tool for getting quotes out fast and getting paid even faster.
+Welcome aboard! We built Invoice Application because we know UK tradespeople have better things to do than spend their evenings buried in paperwork. This is your complete, offline first tool for getting quotes out fast and getting paid even faster.
 
-Whether you're just setting things up or trying to troubleshoot a hiccup, we've got your back. Let's dive in.
+Whether you're just setting things up or trying to troubleshoot a hiccup, we've got you.
 
 ---
 
-## 🚀 Getting Your Account Ready
+## Getting Your Account Ready
 
-Taking a few minutes to set up your profile now will save you hours down the road. Here's the best way to get started:
+Taking a few minutes to set up your profile now will have you looking ultra professional. Here's the best way to get started:
 
-### 1. Make It Yours (Company Profile)
+### 1. Your Brand (Company Profile)
 Your invoices should look as professional as your work.
 * Head over to **More** → **Company Profile**.
-* Drop in your business name, address, and phone number.
+* Choose your profile type (Ltd Company or Sole Trader), drop in your business name, address, company registration number, email and phone number (all optional of course).
 * Upload your company logo. Once you do this, your branding will automatically show up on every PDF you send.
 
 ### 2. Bring in Your Clients
@@ -23,11 +23,14 @@ Your invoices should look as professional as your work.
 
 ### 3. Build Your Item Catalog
 * Go to **Items** → **Add Item**.
-* Set up the services and materials you use most often with their standard prices. Don't worry, you can always tweak the price for specific clients later!
+* Set up the services and materials you use most often with their standard prices. Don't worry, you can always tweak the price for your extra special clients later!
 
 ### 4. Set Your Accounting Preferences
 * Navigate to **More** → **Accounting Preferences**.
 * Pick your financial year-end date so your reporting aligns perfectly when tax season rolls around.
+* Pick your default VAT rate, this will apply to all items you add to your invoice (but dont worry, you can also override this per item if you desire).
+* If you're on the flat rate scheme simple enable the Toggle and we'll take care of the calcuations.
+* You can also configure your Invoice Details
 
 ---
 
@@ -37,8 +40,8 @@ Your invoices should look as professional as your work.
 
 **Writing a New Invoice**
 * Tap **New Invoice** right from your dashboard.
-* Pick your client and start adding items from your catalog (or write up custom ones on the fly).
-* We'll handle the VAT math for you automatically.
+* Pick your client and start adding items from your catalog (or write up new ones on the fly).
+* We'll handle the VAT calculations for you automatically, but always be sure to double check.
 * Take a quick look at the preview to make sure everything is perfect.
 
 **Sending it Off**
@@ -108,7 +111,7 @@ When it's time to do the books:
 Technical glitches are frustrating. Here's how to resolve the most common issues fast.
 
 ### General App Issues
-* **App won't load:** Try force-closing the app and opening it again. Also, double-check that your phone has at least 100MB of free storage space. If it's still acting up, give your phone a quick restart.
+* **App won't load:** Try force closing the app and opening it again. Also, double check that your phone has at least 100MB of free storage space. If it's still acting up, give your phone a quick restart.
 * **Offline worries:** Remember, the app doesn't need WiFi or cellular data at all. If something isn't working, it isn't an internet issue.
 * **Data isn't saving:** You might be out of storage space. Check your phone's Settings to ensure you have room, and confirm that the app has permission to access your storage.
 
@@ -138,22 +141,19 @@ Not at all! Every single feature works completely offline.
 Your data isn't in the cloud, it stays safely on your device. Because of this, we highly recommend exporting your data regularly as a backup.
 
 **Can I sync this across my iPad and my phone?**
-Right now, data is stored per-device. If you get a new phone, you can export your CSV backup from the old phone and import it into the new one.
-
-**How do I handle a refund?**
-Easy! Just create a new invoice and use negative amounts for the credited items, or manually adjust the line items on an existing invoice.
+Right now, data is stored per device. If you get a new phone, you can export your backup from the old phone and import it into the new one. Just be sure to remember the export password as this is needed when importing it into the new device.
 
 **Can I give one client a better rate than another?**
 Absolutely. Your catalog prices are just defaults. When you're building an invoice, you can tap any item and change the price on the fly without messing up your main catalog.
 
 **I accidentally deleted an invoice! Can I get it back?**
-Unfortunately, no. Once it's deleted, it's gone forever. If you think you might need something later, mark it as a "Draft" instead of hitting delete.
+Unfortunately, no. Once it's deleted, it's gone forever. However, we wont allow you delete an invoice once its progressed passed the Draft stage, but dont worry you can always mark it as void once you've removed the attached payments.
 
 ---
 
 ## Still Need a Hand?
 
-If you've checked our common issues and you're still stuck, please double-check that you haven't missed any required fields (they're marked with an asterisk *) and that your phone's operating system is up to date.
+If you've checked our common issues and you're still stuck, please double check that you haven't missed any required fields (they're marked with an asterisk *) and that your phone's operating system is up to date.
 
 We are always working to make Invoice Application better for you. If you have an idea, a feature request, or if something isn't working quite right, please reach out. Your feedback is what makes this tool great.
 
