@@ -86,7 +86,6 @@ We believe your business is *your* business. Here's how we protect your data:
 ### Handoff to Your Accountant
 When it's time to do the books:
 * **CSV Export:** Go to **Reports** → **Export CSV**. This file contains every transaction, categorized expense, and VAT calculation. Just email it straight to your accountant.
-* **PDF Copies:** Every invoice and estimate is safely stored as a PDF for your own records.
 
 ---
 
