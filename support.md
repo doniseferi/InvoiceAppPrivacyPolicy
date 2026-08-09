@@ -70,16 +70,12 @@ We know losing receipts is a nightmare at tax time. Let's fix that.
 * Pick the right category (Fuel, Materials, Travel, etc.) and enter the date and amount.
 * Snap and attach up to 5 photos per expense.
 
-**Your Digital Shoebox**
-* We store your receipt photos directly on your device, never on our servers.
-* If you need to read the fine print, just tap an expense and zoom in on the photo. Your accountant will love you for this.
-
 **Seeing the Big Picture**
 * Check out your expense summaries by category to see where your money is going, and easily export the whole lot for your accountant.
 
 ---
 
-## 🔒 Your Data and Privacy
+## Your Data and Privacy
 
 We believe your business is *your* business. Here's how we protect your data:
 
@@ -94,7 +90,7 @@ When it's time to do the books:
 
 ---
 
-## 💡 Pro Tips for Getting the Most Out of the App
+## Tips for Getting the Most Out of the App
 
 * **Work Anywhere:** Because we're totally offline, you can write up a quote in a customer's basement or out in the country where there's zero cell service.
 * **Swipe to Move Fast:** Try swiping left on items in your lists, it's the quickest way to edit or delete.
@@ -103,7 +99,7 @@ When it's time to do the books:
 
 ---
 
-## Hitting a Snag? Let's Fix It
+## Issues? Let's Fix It
 
 Technical glitches are frustrating. Here's how to resolve the most common issues fast.
 
@@ -128,7 +124,7 @@ Technical glitches are frustrating. Here's how to resolve the most common issues
 
 ---
 
-## 🙋‍♀️ Frequently Asked Questions
+## FAQs
 
 **Do I need an internet connection?**
 Not at all! Every single feature works completely offline.
