@@ -23,7 +23,7 @@ Your invoices should look as professional as your work.
 
 ### 3. Build Your Item Catalog
 * Go to **Items** → **Add Item**.
-* Set up the services and materials you use most often with their standard prices. Don't worry—you can always tweak the price for specific clients later!
+* Set up the services and materials you use most often with their standard prices. Don't worry, you can always tweak the price for specific clients later!
 
 ### 4. Set Your Accounting Preferences
 * Navigate to **More** → **Accounting Preferences**.
@@ -71,7 +71,7 @@ We know losing receipts is a nightmare at tax time. Let's fix that.
 * Snap and attach up to 5 photos per expense.
 
 **Your Digital Shoebox**
-* We store your receipt photos directly on your device—never on our servers.
+* We store your receipt photos directly on your device, never on our servers.
 * If you need to read the fine print, just tap an expense and zoom in on the photo. Your accountant will love you for this.
 
 **Seeing the Big Picture**
@@ -97,7 +97,7 @@ When it's time to do the books:
 ## 💡 Pro Tips for Getting the Most Out of the App
 
 * **Work Anywhere:** Because we're totally offline, you can write up a quote in a customer's basement or out in the country where there's zero cell service.
-* **Swipe to Move Fast:** Try swiping left on items in your lists—it's the quickest way to edit or delete.
+* **Swipe to Move Fast:** Try swiping left on items in your lists, it's the quickest way to edit or delete.
 * **Always Snap a Pic:** Make it a habit to photograph receipts immediately. It takes five seconds and guarantees you won't miss out on tax deductions.
 * **Backup Regularly:** Because your data isn't in the cloud, make sure you export your CSV data monthly or quarterly just to be safe.
 
@@ -135,7 +135,7 @@ Technical glitches are frustrating. Here's how to resolve the most common issues
 Not at all! Every single feature works completely offline.
 
 **Is my data safe in the cloud?**
-Your data isn't in the cloud—it stays safely on your device. Because of this, we highly recommend exporting your data regularly as a backup.
+Your data isn't in the cloud, it stays safely on your device. Because of this, we highly recommend exporting your data regularly as a backup.
 
 **Can I sync this across my iPad and my phone?**
 Right now, data is stored per-device. If you get a new phone, you can export your CSV backup from the old phone and import it into the new one.
