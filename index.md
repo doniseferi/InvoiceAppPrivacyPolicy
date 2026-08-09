@@ -2,7 +2,7 @@ Privacy Policy
 Effective Date: 22/06/2026
 Last Updated: 22/06/2026
 Application: Invoice Application ("the App")
-Publisher / Data Controller (where applicable): Albana Seferi, Flat 15, Princethorpe House, Woodchester Square, London, W2 5SU. Contact: alba.seferi87@gmail.com
+Publisher / Data Controller (where applicable): Albana Seferi
 
 1. Introduction and Scope
 This Privacy Policy ("Policy") explains how personal data is handled in connection with your use of the App, a local-only invoicing, estimating, and expense-tracking application designed for sole traders and small businesses in the United Kingdom, with features intended to assist with HMRC record-keeping obligations (including, where applicable, Making Tax Digital for VAT and Self-Assessment record retention).
@@ -51,7 +51,6 @@ These fields are used solely to render your information on invoices, estimates, 
 
 4.2 Client / Customer Data (Third-Party Data)
 For each client you add, the App stores locally:
-
 Client name
 Company name
 Email address
@@ -59,7 +58,6 @@ Phone number
 Billing address
 A soft-deletion flag enabling reversible deletion
 The App does not store VAT registration numbers or company registration numbers for your clients.
-
 You are responsible, as the independent data controller of your client data, for ensuring you have a lawful basis under UK GDPR Article 6 (typically legitimate interests or contract performance) for processing your clients' personal data and for issuing your own privacy notice to them where required by Articles 13–14.
 
 4.3 Invoice and Estimate Data
@@ -79,14 +77,12 @@ Optional receipt photograph (stored as a local image file path on the device).
 
 4.5 Receipt and Logo Images
 The App allows you to capture or import images for two purposes only:
-
 Receipt photographs attached to expense records.
 Company logo image displayed on your invoices and estimates.
 Images are stored only in the App's local data directory on your device. No optical character recognition (OCR) is performed at any stage; no OCR libraries or third-party OCR APIs are integrated. Images are never uploaded to any cloud service by the App.
 
 5. Information We Do Not Collect
 To remove any ambiguity, the App and developer do not collect, transmit, or receive:
-
 Device model, OS version, app version, language, time zone, or IP address;
 Persistent advertising or tracking identifiers (no IDFA, no IDFV, no Android Advertising ID, no Firebase Installation ID, no Google Advertising ID);
 Geolocation data of any kind (no NSLocationUsageDescription, no Android ACCESS_FINE_LOCATION or ACCESS_COARSE_LOCATION permissions, no Geolocation API calls);
@@ -120,7 +116,6 @@ No other sensitive permissions are requested. The App does not use the microphon
 
 7.1 Local Encrypted Storage
 All structured data is stored in a single SQLite database located at the App's private application data directory (FileSystem.AppDataDirectory/InvoiceApp.db3), encrypted at rest using SQLCipher with AES-256.
-
 The database encryption key is a 256-bit random value generated on the device using a cryptographically secure random number generator (RandomNumberGenerator.GetBytes(32)).
 The key is stored exclusively in the platform's secure storage: the iOS Keychain (backed by the Secure Enclave on supported devices) and the Android Keystore (backed by hardware-backed key storage where available).
 The key is app-generated and device-secured. It is not customer-managed in the enterprise sense, is never exported, and is never transmitted off-device.
@@ -131,7 +126,6 @@ When you choose to export a complete backup of your data (database plus media fi
 
 7.3 Access Controls
 Because there is no server, no developer endpoint, no remote administration capability, and no developer-side data store, no developer or third party can access your data remotely. Data security relies on:
-
 SQLCipher AES-256 encryption with a device-stored key;
 Platform application sandboxing on iOS and Android;
 Secure storage of the encryption key in Keychain / Keystore;
@@ -142,20 +136,18 @@ The App contains no networking client code. There is no HttpClient, WebClient, R
 
 8. Third-Party SDKs and Services
 The App integrates only the following components, all of which operate entirely on-device and none of which transmit personal data externally:
-
-Component	Function	Network Behaviour
-Microsoft.Maui.Controls	Cross-platform UI framework	None initiated by the App
-CommunityToolkit.Maui	UI helper components	None
-Microsoft.Extensions.Logging.Debug	Debug-only console logging (development builds)	None; writes to local debug console only
-SkiaSharp / SkiaSharp.Views	On-device PDF and image rendering	None
-sqlite-net-sqlcipher / SQLitePCLRaw.bundle_e_sqlcipher	Local encrypted database	None
+Component	                                            Function	                                                                                    Network Behaviour
+Microsoft.Maui.Controls	                                Cross-platform UI framework	                                                                    None initiated by the App
+CommunityToolkit.Maui	                                UI helper components	                                                                        None
+Microsoft.Extensions.Logging.Debug                      Debug-only console logging (development builds)	                                                None; writes to local debug console only
+SkiaSharp / SkiaSharp.Views	                            On-device PDF and image rendering	                                                            None
+sqlite-net-sqlcipher / SQLitePCLRaw.bundle_e_sqlcipher	Local encrypted database	                                                                    None
 There are no analytics SDKs, no crash-reporting SDKs, no attribution SDKs, no advertising SDKs, no push-notification services, and no third-party authentication providers integrated. No SDK transfers data outside the United Kingdom or the European Economic Area, because no SDK transfers data anywhere.
 
 9. Sharing and Export of Data
 
 9.1 Native OS Share Sheet
 When you choose to share an invoice, estimate, CSV report, or backup file, the App invokes the operating system's native share sheet (UIActivityViewController on iOS, the Android Intent chooser on Android) via the MAUI Share.Default.RequestAsync API. You select the destination (for example, Mail, Messages, AirDrop, Drive, Files, a printer, or another installed app).
-
 The developer has no involvement in, and no visibility of, the destination you choose or the recipient you select. Once you hand a file to another app or service via the share sheet, that file becomes subject to the privacy policy and data-handling practices of the destination app or service, which are outside the developer's control. You should review the privacy practices of any service to which you share data.
 
 9.2 Direct Email or SMS
@@ -169,7 +161,6 @@ Any paid features of the App are processed exclusively through Apple In-App Purc
 
 11. Lawful Basis for Processing (UK GDPR Article 6)
 To the limited extent that any processing activity engages UK GDPR with the developer as controller (for example, App Store purchase data received from Apple or Google):
-
 Performance of a contract (Article 6(1)(b)) — to provide the App and any purchased features.
 Legitimate interests (Article 6(1)(f)) — to operate, support, and protect the App. These interests are limited and balanced against your rights and freedoms.
 For all data you enter into the App, you are the controller, and you must determine and document your own lawful basis for processing your clients' and suppliers' personal data.
@@ -211,7 +202,6 @@ Consistent with this Policy, the Apple App Privacy disclosure declares "Data Not
 
 19.2 Google Play Data Safety Form
 Consistent with this Policy, the Google Play Data Safety disclosure declares no data collected and no data shared by the developer. The form additionally acknowledges:
-
 Data is encrypted in transit: Not applicable (no transit occurs).
 Data is encrypted at rest: Yes (SQLCipher AES-256).
 Users can request data deletion: Yes (built-in instant in-app erase).
@@ -225,9 +215,7 @@ The developer may update this Policy from time to time to reflect changes in the
 
 22. Contact
 For questions about this Policy, please contact:
-
-Email: alba.seferi87@gmail.com
-Postal: Flat 15, Princethorpe House, Woodchester Square, London W2 5SU
+Email: invoiceappcustomersupport@gmail.com
 For privacy complaints in the UK, you may also contact the Information Commissioner's Office (ico.org.uk).
 
 23. Summary (Non-Binding Plain English)
