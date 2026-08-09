@@ -62,9 +62,6 @@ Your invoices should look as professional as your work.
 * Once the client says yes, open the saved estimate.
 * Just swipe left and tap **Convert to Invoice**. All the details carry over instantly, but you can still make adjustments before sending it out.
 
-**Keeping Things Tidy**
-* Your estimates are organized by client and date. If a quote falls through and you want to clear the clutter, just swipe left and tap **Delete**.
-
 ### Tracking Expenses & Receipts
 We know losing receipts is a nightmare at tax time. Let's fix that.
 
@@ -106,7 +103,7 @@ When it's time to do the books:
 
 ---
 
-## 🆘 Hitting a Snag? Let's Fix It
+## Hitting a Snag? Let's Fix It
 
 Technical glitches are frustrating. Here's how to resolve the most common issues fast.
 
@@ -122,13 +119,12 @@ Technical glitches are frustrating. Here's how to resolve the most common issues
 
 ### Photos & Receipts
 * **Camera won't attach photos:** Head into your phone's Settings and make sure the app is allowed to use your Camera and Photo Library. If you're out of phone storage, or if the image files are massive, try freeing up some space.
-* **Blurry receipts:** Give your camera lens a quick wipe, make sure you're in decent lighting, and hold the phone straight-on to avoid shadows over the text.
+* **Blurry receipts:** Give your camera lens a quick wipe, make sure you're in decent lighting, and hold the phone straight on to avoid shadows over the text.
 
 ### Exports & Settings
 * **CSV export is failing:** Ensure you actually have some saved transactions to export, and check that your dates and amounts are formatted correctly.
 * **Missing expense categories:** The app comes with a standard set of pre-configured categories. If you absolutely need custom ones, please reach out to our support team.
 * **Need to change VAT?** You can update these anytime under **More** → **Accounting Preferences**.
-* **Customizing your PDFs:** Want to change fonts, colors, or add custom terms? Head to **PDF Styling** in your settings.
 
 ---
 
